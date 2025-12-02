@@ -1,0 +1,36 @@
+@media (max-width: 768px) {
+    .header__search {
+        display: none;
+    }
+
+    .pins-grid {
+        grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    }
+
+    .boards-grid {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+    .header__nav-item span {
+        display: none;
+    }
+
+    .pins-grid {
+        grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    }
+
+    .boards-grid {
+        grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    }
+
+    .modal__content {
+        width: 95%;
+        padding: 16px;
+    }
+
+    .section__title {
+        font-size: 24px;
+    }
+}
